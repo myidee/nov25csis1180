@@ -1,0 +1,151 @@
+        /* 1. Reset and Font */
+        body {
+            /* Using standard fallback fonts */
+            font-family: 'Roboto', Arial, sans-serif;
+
+            /* CSS GRID for body layout */
+            display: grid;
+            grid-template-areas:
+                "header navigation"
+                "hero   menu"
+                "about  about"
+                "footer footer";
+            grid-template-columns: 2fr 1fr;
+            grid-template-rows: auto auto auto auto;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* 2. Headlines and Links */
+        h1,
+        h2 {
+            /* Using standard fallback fonts */
+            font-family: 'Playfair Display', Georgia, serif;
+            text-align: center;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* 3. Header Styling (using CSS Grid) */
+        header {
+            background-color: #fff;
+            padding: 15px 5%;
+        }
+
+        header h1 {
+            grid-area: header;
+            font-size: 1.8rem;
+        }
+
+        nav a {
+            margin-left: 20px;
+            padding: 50px 50px 10px 10px;
+
+        }
+
+        nav {
+            grid-area: navigation;
+            align-self: center;
+        }
+
+
+        /* 4. Main Content Styling */
+        section {
+            text-align: center;
+        }
+
+        #about {
+            grid-area: about;
+            background-color: #6d4c41;
+            color: white;
+            padding: 60px;
+        }
+
+        #hero {
+            grid-area: hero;
+            background: #e8d8c3;
+            color: #6d4c41;
+            padding: 40px 20px;
+        }
+
+        #hero h2 {
+            font-size: 2.5rem;
+            color: #6d4c41;
+        }
+
+        /* Responsive and Aesthetic Image Styling (NEW) */
+        img {
+            max-width: 100%;
+            /* Ensures images scale down on smaller screens */
+            height: auto;
+            margin-top: 30px;
+        }
+
+        #menu img {
+            max-height: 300px;
+            margin: 20px auto;
+        }
+
+        /* Menu Styling */
+        #menu {
+            grid-area: menu;
+            background: #e8d8c3;
+            /* Match hero background */
+            text-align: center;
+            padding: 20px 50px 10px 10px;
+        }
+
+        #menu h2 {
+            text-align: center;
+        }
+
+        #menu ul {
+            list-style: none;
+            /* Remove bullet points */
+            margin: 20px 0;
+        }
+
+        #menu li {
+            background-color: #fff;
+            margin: 10px 0;
+            padding: 15px;
+            text-align: left;
+            cursor: pointer;
+        }
+
+        /* 5. Button and Footer Styling */
+        #specialButton {
+            background-color: #6d4c41;
+            /* Main brand color */
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        footer {
+            grid-area: footer;
+            background-color: #333;
+            color: #ccc;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9rem;
+        }
+
+        /* Hidden Message */
+        .hidden-message {
+            display: none;
+            /* Initially hide the message */
+            background-color: #fff;
+            color: #6d4c41;
+            border: 2px solid #a1887f;
+            padding: 15px;
+            margin-top: 20px;
+            max-width: 300px;
+            margin-left: auto;
+            margin-right: auto;
+        }
